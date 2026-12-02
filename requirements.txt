@@ -1,0 +1,8 @@
+Scrapy>=2.11.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pymongo>=4.6.0
+dnspython>=2.4.0
+itemadapter>=0.8.0
+curl_cffi>=0.7.0
+python-dotenv>=1.0.0
