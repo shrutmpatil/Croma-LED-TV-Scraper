@@ -6,3 +6,7 @@ dnspython>=2.4.0
 itemadapter>=0.8.0
 curl_cffi>=0.7.0
 python-dotenv>=1.0.0
+
+# Optional dependencies (uncomment if needed):
+# playwright>=1.40.0
+# pytest>=8.0.0
