@@ -3,13 +3,15 @@
 from __future__ import annotations
 
 import argparse
+import os
+from pathlib import Path
 import sys
 from typing import List, Optional
 
-from scrapy.crawler import CrawlerProcess
-from scrapy.utils.project import get_project_settings
-
-from croma_scrapy.spiders.croma_led_tvs import CromaLedTvSpider
+PROJECT_DIR = Path(__file__).resolve().parent
+if str(PROJECT_DIR) not in sys.path:
+    sys.path.insert(0, str(PROJECT_DIR))
+os.environ.setdefault("SCRAPY_SETTINGS_MODULE", "croma_scrapy.settings")
 
 
 def build_arg_parser() -> argparse.ArgumentParser:
